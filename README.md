@@ -18,7 +18,7 @@
 - Light & Dark mode
 - Tablet and wide screen support
 - Local backups
-- Data Export ([documentation](docs/export.md))
+- Data Export 
 - Track total expenditure by product, category, shop, or producer
 - Compare prices across shops
 - Rank categories and shops based on money spent
